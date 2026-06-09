@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.yolo_config/
+waypoints.json
+models/*.pt
+models/*.onnx
+*.zip
+*.raw
+*.wav
+pip-cache/
+tmp/
